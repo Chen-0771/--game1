@@ -33,7 +33,7 @@ void Setup()
     fruitX = rand() % width;
     fruitY = rand() % height;
 }
-
+//yse
 // 绘制游戏界面
 void Draw()
 {
